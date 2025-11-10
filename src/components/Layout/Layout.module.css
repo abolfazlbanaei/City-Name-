@@ -1,0 +1,50 @@
+.mainLayout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #14142a;
+    color: #f0f0f5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+    background: #2b2b4a; 
+    padding: 1rem 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.headerTitle {
+    color: #9f9fee; 
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.content {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    padding: 3rem 1rem;
+}
+
+.footer {
+    background: #2b2b4a;
+    padding: 0.8rem 2rem;
+    text-align: center;
+    border-top: 1px solid #3d3d63;
+    font-size: 0.9rem;
+    color: #9f9fee;
+}
+
+.footerLink {
+    color: #9f9fee;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footerLink:hover {
+    color: #ffffff;
+}
